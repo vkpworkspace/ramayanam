@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="nightDawn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3E3228"/>
+      <stop offset="55%" stop-color="#6F5642"/>
+      <stop offset="100%" stop-color="#C8A97E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#nightDawn)"/>
+  <!-- Moonlit Ashoka trees & hopeful sunrise horizon -->
+  <circle cx="560" cy="145" r="44" fill="#FFF6DE" opacity="0.9"/>
+  <circle cx="560" cy="145" r="76" fill="#F4D799" opacity="0.22"/>
+  <path d="M0 370C150 325 320 350 470 330C600 315 700 335 800 320V500H0V370Z" fill="#382719" opacity="0.72"/>
+  <!-- Ashoka tree silhouettes -->
+  <path d="M120 420V210M120 250C95 220 75 230 65 255M120 230C150 205 170 218 182 242" stroke="#2D1F14" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="122" cy="195" rx="85" ry="62" fill="#4B3B2B" opacity="0.78"/>
+  <!-- Quiet lotus reflection -->
+  <ellipse cx="420" cy="430" rx="180" ry="22" fill="#F4DFB4" opacity="0.22"/>
+  <rect x="18" y="18" width="764" height="464" stroke="#B18A45" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Ramayanam Lotus and Kodanda Crest">
+  <circle cx="32" cy="32" r="30" fill="#FFFDF7" stroke="#B18A45" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="25.5" stroke="#DCCDB5" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+  <!-- Graceful vertical Kodanda bow arc -->
+  <path d="M26 11C19 19 19 25.5 23 32C19 38.5 19 45 26 53" stroke="#B18A45" stroke-width="2.1" stroke-linecap="round"/>
+  <line x1="26" y1="12" x2="26" y2="52" stroke="#776653" stroke-width="0.8" stroke-opacity="0.7"/>
+  <!-- Restrained arrow shaft -->
+  <line x1="16" y1="32" x2="48" y2="32" stroke="#702E32" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M44 28.5L50 32L44 35.5" stroke="#702E32" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Lotus motif -->
+  <path d="M36 22C39.5 26 40.5 30 36 32C31.5 30 32.5 26 36 22Z" fill="#B18A45" fill-opacity="0.28" stroke="#B18A45" stroke-width="1.1"/>
+  <path d="M36 42C39.5 38 40.5 34 36 32C31.5 34 32.5 38 36 42Z" fill="#B18A45" fill-opacity="0.28" stroke="#B18A45" stroke-width="1.1"/>
+  <circle cx="36" cy="32" r="2.2" fill="#702E32"/>
+</svg>

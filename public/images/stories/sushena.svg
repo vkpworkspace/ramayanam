@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="herb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6ECD6"/>
+      <stop offset="100%" stop-color="#DEC8A2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#herb)"/>
+  <!-- Distant Himalayan Dronagiri peak glow -->
+  <path d="M0 360L210 215L365 290L530 175L710 285L800 240V500H0V360Z" fill="#A68B67" opacity="0.5"/>
+  <circle cx="530" cy="175" r="95" fill="#FFF8E2" opacity="0.35"/>
+  <!-- Healing Sanjeevani leaves & mortar motif -->
+  <path d="M350 330H450L435 385C432 396 368 396 365 385L350 330Z" fill="#702E32" opacity="0.82"/>
+  <path d="M400 265C420 285 422 315 400 330C378 315 380 285 400 265Z" fill="#B18A45" opacity="0.85"/>
+  <path d="M372 285C392 292 400 315 390 328C374 322 365 300 372 285Z" fill="#8C6B32" opacity="0.75"/>
+  <path d="M428 285C408 292 400 315 410 328C426 322 435 300 428 285Z" fill="#8C6B32" opacity="0.75"/>
+  <rect x="18" y="18" width="764" height="464" stroke="#B18A45" stroke-opacity="0.4" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6E9CE"/>
+      <stop offset="55%" stop-color="#EED9B4"/>
+      <stop offset="100%" stop-color="#DCC296"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.65" cy="0.34" r="0.36">
+      <stop offset="0%" stop-color="#FFF9E6" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#E4BA6C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#E4BA6C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DFC9A3"/>
+      <stop offset="100%" stop-color="#B99C73"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <rect width="800" height="500" fill="url(#sun)"/>
+  <circle cx="520" cy="170" r="46" fill="#FFF7DF" opacity="0.9"/>
+  <!-- Distant Rishyamuka hills -->
+  <path d="M0 320L120 235L235 280L360 195L490 265L630 185L800 260V500H0V320Z" fill="#C9B08A" opacity="0.55"/>
+  <!-- Mid-ground granite ridges -->
+  <path d="M0 355C80 315 160 295 230 330C290 295 360 285 430 330C510 275 595 270 675 315C730 295 770 300 800 320V500H0V355Z" fill="#9E825E" opacity="0.72"/>
+  <!-- Granite boulders of Kishkindha -->
+  <ellipse cx="155" cy="360" rx="95" ry="52" fill="#7D6448"/>
+  <ellipse cx="220" cy="378" rx="68" ry="38" fill="#685038"/>
+  <ellipse cx="645" cy="355" rx="110" ry="58" fill="#765D43"/>
+  <ellipse cx="565" cy="380" rx="75" ry="36" fill="#5D4731"/>
+  <!-- Pampa waters -->
+  <rect y="390" width="800" height="110" fill="url(#lake)"/>
+  <path d="M290 420H540M340 442H500M250 462H570" stroke="#FFF8E6" stroke-width="1.5" stroke-opacity="0.45" stroke-linecap="round"/>
+  <!-- Sacred cave arch & lotus motif -->
+  <path d="M620 350C620 320 670 320 670 350V390H620V350Z" fill="#382719" opacity="0.75"/>
+  <circle cx="150" cy="435" r="7" fill="#702E32" opacity="0.7"/>
+  <circle cx="172" cy="442" r="5" fill="#B18A45" opacity="0.8"/>
+  <!-- Framing border -->
+  <rect x="16" y="16" width="768" height="468" stroke="#B18A45" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>

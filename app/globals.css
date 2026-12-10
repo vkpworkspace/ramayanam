@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  /* Divine Temple Ivory Colour System */
+  --color-warm-ivory: #F8F3E8;
+  --color-sandalwood-beige: #E9DDC8;
+  --color-antique-gold: #B18A45;
+  --color-antique-gold-dark: #8F6D30;
+  --color-deep-brown: #382719;
+  --color-muted-brown: #776653;
+  --color-deep-maroon: #702E32;
+  --color-deep-maroon-hover: #5A2327;
+  --color-soft-ivory: #FFFDF7;
+  --color-muted-beige: #DCCDB5;
+
+  /* Typography Tokens */
+  --font-malayalam: var(--font-noto-malayalam), "Noto Sans Malayalam", sans-serif;
+  --font-serif-en: var(--font-playfair-display), "Playfair Display", Georgia, serif;
+  --font-sans-en: var(--font-inter), "Inter", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --bg-primary: #F8F3E8;
+  --bg-secondary: #E9DDC8;
+  --bg-card: #FFFDF7;
+  --text-primary: #382719;
+  --text-secondary: #776653;
+  --accent-gold: #B18A45;
+  --accent-maroon: #702E32;
+  --border-muted: #DCCDB5;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #F8F3E8;
+  color: #382719;
+}
+
+body {
+  background-color: #F8F3E8;
+  color: #382719;
+  font-family: var(--font-noto-malayalam), var(--font-inter), system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+@layer base {
+  /* Malayalam and bilingual typography refinement */
+  :lang(ml),
+  .font-ml {
+    font-family: var(--font-noto-malayalam), "Noto Sans Malayalam", sans-serif;
+    line-height: 1.7;
+    letter-spacing: 0;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  .font-en-heading {
+    font-family: var(--font-playfair-display), "Playfair Display", Georgia, serif;
+  }
+
+  .font-en-body {
+    font-family: var(--font-inter), "Inter", system-ui, sans-serif;
+  }
+}
+
+/* Fluid heading scale */
+.heading-hero-ml {
+  font-size: clamp(2.5rem, 5vw + 1rem, 4.5rem);
+  line-height: 1.2;
+}
+
+.heading-section-ml {
+  font-size: clamp(1.65rem, 2.5vw + 0.85rem, 2.5rem);
+  line-height: 1.35;
+}
+
+.heading-section-en {
+  font-size: clamp(1.5rem, 2.2vw + 0.8rem, 2.35rem);
+  line-height: 1.25;
+}
+
+/* Accessible focus outline */
+:focus-visible {
+  outline: 2px solid #B18A45;
+  outline-offset: 3px;
+}
+
+/* Subtle custom selection */
+::selection {
+  background-color: #E9DDC8;
+  color: #382719;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

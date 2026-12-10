@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5E5C8"/>
+      <stop offset="55%" stop-color="#E7C697"/>
+      <stop offset="100%" stop-color="#C99A6B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.4" r="0.45">
+      <stop offset="0%" stop-color="#FFF9E8" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#D9A858" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#D9A858" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#dusk)"/>
+  <rect width="800" height="500" fill="url(#glow)"/>
+  <circle cx="400" cy="190" r="64" fill="#FFF6DC" opacity="0.85"/>
+  <!-- Misty mountains & forest canopy -->
+  <path d="M0 340L160 250L310 310L470 230L640 295L800 245V500H0V340Z" fill="#9A7D5B" opacity="0.5"/>
+  <path d="M0 390C110 355 240 370 370 355C500 340 650 365 800 340V500H0V390Z" fill="#5D4632" opacity="0.8"/>
+  <!-- Soaring noble eagle silhouette (Jatayu) -->
+  <path d="M265 182C310 148 355 150 392 178C410 168 424 168 436 176C472 145 520 146 560 180C515 174 475 186 445 205C428 216 418 228 402 232C385 228 372 214 352 203C322 186 292 178 265 182Z" fill="#382719" opacity="0.88"/>
+  <path d="M396 225L380 255L402 246L422 255L408 225Z" fill="#382719" opacity="0.88"/>
+  <!-- Temple border -->
+  <rect x="18" y="18" width="764" height="464" stroke="#B18A45" stroke-opacity="0.4" stroke-width="1.5"/>
+</svg>
