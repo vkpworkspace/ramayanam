@@ -78,5 +78,8 @@ describe("UI components & bilingual rendering", () => {
     expect(
       screen.queryByText(ml.footer.socialPlaceholderNote),
     ).not.toBeInTheDocument();
+    expect(
+      screen.getByText("ramayanam.malayalam@gmail.com"),
+    ).toBeInTheDocument();
   });
 });

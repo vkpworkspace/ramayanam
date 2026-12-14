@@ -16,7 +16,7 @@ export const MAIN_NAV_ITEMS: NavItem[] = [
 
 export const SITE_CONFIG = {
   baseUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://ramayanam.example",
-  contactEmail: "editorial@ramayanam.example",
+  contactEmail: "ramayanam.malayalam@gmail.com",
   socialLinks: [
     {
       name: "YouTube",
