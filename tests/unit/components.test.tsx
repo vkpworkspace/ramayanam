@@ -23,7 +23,7 @@ describe("UI components & bilingual rendering", () => {
 
   it("renders HeroSection with Kodanda bow, heading, and primary/secondary CTAs", () => {
     const { container } = render(<HeroSection locale="ml" t={ml} />);
-    expect(screen.getByText("|| भारतीय ഇതിഹാസം ||")).toBeInTheDocument();
+    expect(screen.getByText("|| ഭാരതീയ ഇതിഹാസം ||")).toBeInTheDocument();
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
       "രാമായണം",
     );

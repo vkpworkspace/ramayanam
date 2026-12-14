@@ -28,7 +28,7 @@ export const en = {
     switchLanguageAria: "ഭാഷ മലയാളത്തിലേക്ക് മാറ്റുക",
   },
   hero: {
-    introLabel: "|| भारतीय ഇതിഹാസം ||",
+    introLabel: "|| ഭാരതീയ ഇതിഹാസം ||",
     heading: "രാമായണം",
     englishSubtitle: "The Timeless Epic of Dharma, Devotion & Life",
     description:

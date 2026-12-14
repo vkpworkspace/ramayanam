@@ -28,7 +28,7 @@ export const ml = {
     switchLanguageAria: "Switch language to English",
   },
   hero: {
-    introLabel: "|| भारतीय ഇതിഹാസം ||",
+    introLabel: "|| ഭാരതീയ ഇതിഹാസം ||",
     heading: "രാമായണം",
     englishSubtitle: "The Timeless Epic of Dharma, Devotion & Life",
     description:
@@ -174,9 +174,9 @@ export const ml = {
 type DeepWiden<T> = T extends string
   ? string
   : T extends readonly (infer U)[]
-    ? readonly DeepWiden<U>[]
-    : T extends object
-      ? { readonly [K in keyof T]: DeepWiden<T[K]> }
-      : T;
+  ? readonly DeepWiden<U>[]
+  : T extends object
+  ? { readonly [K in keyof T]: DeepWiden<T[K]> }
+  : T;
 
 export type Translations = DeepWiden<typeof ml>;
