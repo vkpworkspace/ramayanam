@@ -20,15 +20,21 @@ export const SITE_CONFIG = {
   socialLinks: [
     {
       name: "YouTube",
-      href: process.env.NEXT_PUBLIC_YOUTUBE_URL || null,
+      href:
+        process.env.NEXT_PUBLIC_YOUTUBE_URL ||
+        "https://www.youtube.com/@ramayanam.malayalam",
     },
     {
       name: "Facebook",
-      href: process.env.NEXT_PUBLIC_FACEBOOK_URL || null,
+      href:
+        process.env.NEXT_PUBLIC_FACEBOOK_URL ||
+        "https://www.facebook.com/adhyathmikaramayanam/",
     },
     {
       name: "Instagram",
-      href: process.env.NEXT_PUBLIC_INSTAGRAM_URL || null,
+      href:
+        process.env.NEXT_PUBLIC_INSTAGRAM_URL ||
+        "https://www.instagram.com/ramayanam.malayalam/?hl=en",
     },
   ],
 };

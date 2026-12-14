@@ -2,6 +2,7 @@ import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import { SearchDialog } from "@/components/common/SearchDialog";
 import { HeroSection } from "@/components/home/HeroSection";
+import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { en } from "@/data/translations/en";
 import { ml } from "@/data/translations/ml";
@@ -58,5 +59,24 @@ describe("UI components & bilingual rendering", () => {
 
     fireEvent.click(screen.getByText(ml.search.clear));
     expect(screen.getByText(ml.search.initialPrompt)).toBeInTheDocument();
+  });
+
+  it("renders Footer with configured social links", () => {
+    render(<Footer locale="ml" t={ml} />);
+    expect(screen.getByRole("link", { name: "YouTube" })).toHaveAttribute(
+      "href",
+      "https://www.youtube.com/@ramayanam.malayalam",
+    );
+    expect(screen.getByRole("link", { name: "Facebook" })).toHaveAttribute(
+      "href",
+      "https://www.facebook.com/adhyathmikaramayanam/",
+    );
+    expect(screen.getByRole("link", { name: "Instagram" })).toHaveAttribute(
+      "href",
+      "https://www.instagram.com/ramayanam.malayalam/?hl=en",
+    );
+    expect(
+      screen.queryByText(ml.footer.socialPlaceholderNote),
+    ).not.toBeInTheDocument();
   });
 });

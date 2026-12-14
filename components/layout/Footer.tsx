@@ -85,9 +85,11 @@ export function Footer({ locale, t }: FooterProps) {
                   ),
                 )}
               </div>
-              <p className="text-[11px] text-[#776653] mt-2">
-                {t.footer.socialPlaceholderNote}
-              </p>
+              {SITE_CONFIG.socialLinks.some((social) => !social.href) && (
+                <p className="text-[11px] text-[#776653] mt-2">
+                  {t.footer.socialPlaceholderNote}
+                </p>
+              )}
             </div>
           </div>
 
